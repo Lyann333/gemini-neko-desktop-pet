@@ -1,0 +1,28 @@
+# Build outputs & IDE files
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+release/
+
+# Local handoff / personal notes (may contain local paths)
+HANDOFF.md
+
+# Heavy 480x518 PNG animation sequences (~500 MB) are distributed via GitHub Releases
+# (Keep assets/animations/animations.json tracked in Git!)
+assets/animations/*/*.png
+assets/animations/*/*.webp
+assets/animations/*/*.gif
+
+# Legacy unused static sprite folders
+assets/skins/
+assets/frames/
+
+# Raw video captures & temporary archives
+*.mp4
+*.webm
+*.mov
+*.zip
+*.7z

@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "canvasWidth": 480,
+  "canvasHeight": 518,
+  "defaultFps": 18,
+  "clips": {
+    "idle":      { "label": "待机呼吸眨眼", "fps": 20, "loop": true,  "pingPong": false, "folder": "idle" },
+    "walk":      { "label": "桌面散步",     "fps": 22, "loop": true,  "pingPong": false, "folder": "walk" },
+    "wave":      { "label": "元气挥手",     "fps": 18, "loop": false, "pingPong": false, "folder": "wave" },
+    "bow":       { "label": "优雅行礼",     "fps": 18, "loop": false, "pingPong": false, "folder": "bow" },
+    "think":     { "label": "托腮思考",     "fps": 18, "loop": false, "pingPong": false, "folder": "think" },
+    "stretch":   { "label": "伸个懒腰",     "fps": 18, "loop": false, "pingPong": false, "folder": "stretch" },
+    "eat":       { "label": "干饭吃鲷鱼烧", "fps": 18, "loop": false, "pingPong": false, "folder": "eat" },
+    "sleep":     { "label": "坐下打盹",     "fps": 18, "loop": false, "pingPong": false, "folder": "sleep" },
+    "lifted":    { "label": "拎起挣扎",     "fps": 22, "loop": true,  "pingPong": false, "folder": "lifted" },
+    "xd":        { "label": "戳戳开心",     "fps": 18, "loop": false, "pingPong": false, "folder": "xd" },
+    "celebrate": { "label": "欢呼跳跃",     "fps": 18, "loop": false, "pingPong": false, "folder": "celebrate" },
+    "shy":       { "label": "害羞脸红",     "fps": 18, "loop": false, "pingPong": false, "folder": "shy" },
+    "angry":     { "label": "气鼓鼓",       "fps": 18, "loop": false, "pingPong": false, "folder": "angry" },
+    "dizzy":     { "label": "被戳晕",       "fps": 18, "loop": false, "pingPong": false, "folder": "dizzy" },
+    "heart":     { "label": "双手比心",     "fps": 18, "loop": false, "pingPong": false, "folder": "heart" },
+    "drink":     { "label": "捧杯喝茶",     "fps": 18, "loop": false, "pingPong": false, "folder": "drink" },
+    "read":      { "label": "翻看笔记",     "fps": 18, "loop": false, "pingPong": false, "folder": "read" },
+    "coding":    { "label": "一起敲代码",   "fps": 18, "loop": false, "pingPong": false, "folder": "coding" }
+  }
+}
